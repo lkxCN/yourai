@@ -16,8 +16,13 @@ along with this program. If not, see <https://www.gnu.org/licenses/>.
 
 For commercial licensing, please contact support@quantumnous.com
 */
+export { AnnouncementBanner } from './sections/announcement-banner'
+export { BuildShowcase } from './sections/build-showcase'
 export { CTA } from './sections/cta'
-export { Features } from './sections/features'
+export { DataPolicies } from './sections/data-policies'
+export { FailoverSection } from './sections/failover'
 export { Hero } from './sections/hero'
-export { HowItWorks } from './sections/how-it-works'
-export { Stats } from './sections/stats'
+export { ModelsShowcase } from './sections/models-showcase'
+export { RoutingValue } from './sections/routing-value'
+export { TeamsMarquee } from './sections/teams-marquee'
+export { UsageDashboard } from './sections/usage-dashboard'
